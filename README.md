@@ -8,9 +8,9 @@
 # ~~To really write something from scratch, I would need to create a universe, chips, Os, ide, then finally the code without ml libraries like I did here, or take the organic root and "write" some humanoids with bilogical neural networks, but let's take scratch to mean the second to last item in the list, i.e. write a basic neural net without explicit neural net libraries like tensorflow or mxnet.
 
 
-![Alt text](https://github.com/iCosmosNeuroverse/ "default page")
+![Alt text](https://github.com/iCosmosNeuroverse/NEURAL_NETWORK_PRACTICE_JUNE_2026/blob/main/NN_GUESS_XOR_INPUT_1_1.png "default page")
   
-![Alt text](https://github.com/iCosmosNeuroverse/ "default page")
+![Alt text](https://github.com/iCosmosNeuroverse/NEURAL_NETWORK_PRACTICE_JUNE_2026/blob/main/NN_GUESS_XOR_INPUT_1_0.png "default page")
   
   
 NEURAL_NETWORK_PRACTICE_2026_JAN_5
